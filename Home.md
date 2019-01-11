@@ -1,1 +1,2 @@
-Welcome to the angular-7-by-practice wiki!
+# Angular 7 by practice wiki.
+* [Notes](./Notes)
